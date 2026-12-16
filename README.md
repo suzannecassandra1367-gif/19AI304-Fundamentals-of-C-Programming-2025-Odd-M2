@@ -56,7 +56,35 @@
 ### Step 11:
   Stop
 # Program:
+```
+#include <stdio.h>
+int main(){
+    float math, science, english, average;
+    scanf("%f %f %f", &math, &science, &english);
+    average = (math + science + english) / 3.0;
+    printf("Average Marks = %.2f\n", average);
+    if (average >= 90.0){
+        printf("Grade = A");
+    }
+    else{
+        if (average >= 75.0){
+            printf("Grade = B");
+        }
+        else{
+            if (average >= 50.0){
+                printf("Grade = C");
+            }
+            else{
+                printf("Grade = F");
+            }
+        }
+    }
+    return 0;
+}
+```
 # Output:
+<img width="278" height="177" alt="image" src="https://github.com/user-attachments/assets/e5558d5e-fd79-4ec2-9c8a-04bef629bb66" />
+
 # Result: 
 Thus, the program was implemented and executed successfully, and the required output was obtained.
 
@@ -88,7 +116,20 @@ Thus, the program was implemented and executed successfully, and the required ou
   Stop
 
 # Program:
+```
+#include <stdio.h>
+int main(){
+    int num = 15;
+    int i;
+    for(i = 1; i <= 10; i++){
+        printf("%d x %d = %d\n", num, i, num * i);
+    }
+    return 0;
+}
+```
 # Output:
+<img width="181" height="338" alt="image" src="https://github.com/user-attachments/assets/77418c9b-70ab-46c6-b85f-bf0bd18e9145" />
+
 # Result: 
 Thus, the program was implemented and executed successfully, and the required output was obtained.
 
@@ -131,7 +172,32 @@ Thus, the program was implemented and executed successfully, and the required ou
 ### Step 7:   
   Stop
 # Program:
+```
+#include <stdio.h>
+int main(){
+    int num, i, flag = 0;
+    scanf("%d", &num);
+    if(num <= 1){
+        printf("%d is not a Prime Number.", num);
+    }
+    else{
+        for(i = 2; i < num; i++){
+            if(num % i == 0){
+                flag = 1;
+                break;
+            }
+        }
+        if(flag == 0)
+            printf("%d is a Prime Number.", num);
+        else
+            printf("%d is not a Prime Number.", num);
+    }
+    return 0;
+}
+```
 # Output:
+<img width="295" height="70" alt="image" src="https://github.com/user-attachments/assets/9512222e-71b7-4b87-9e11-21bb4235f4d4" />
+
 # Result: 
 Thus, the program was implemented and executed successfully, and the required output was obtained.
 
@@ -179,7 +245,36 @@ Thus, the program was implemented and executed successfully, and the required ou
 ### Step 8:   
   Stop
 # Program:
+```
+#include <stdio.h>
+int main(){
+    int i, j;
+    for(i = 1; i <= 5; i++){
+        for(j = 1; j <= 5; j++){
+            if(i == 1){
+                printf("%d", j);
+            }
+            else if(i == 5){
+                printf("%d", 6 - j);
+            }
+            else{
+                if(j == 1)
+                    printf("%d", i);
+                else if(j == 5)
+                    printf("%d", 6 - i);
+                else
+                    printf(" ");
+            }
+        }
+        printf("\n");
+    }
+    return 0;
+}
+```
+
 # Output:
+<img width="90" height="177" alt="image" src="https://github.com/user-attachments/assets/813e1bec-e457-4bec-9410-244fcbfaf9b0" />
+
 # Result: 
   Thus, the program was implemented and executed successfully, and the required output was obtained.
 
@@ -232,6 +327,46 @@ Thus, the program was implemented and executed successfully, and the required ou
   Decrease i by 1 and go back to Step 6.
 ### Step 8:
   Stop
+## Program:
+```
+#include <stdio.h>
+
+int main()
+{
+    int i, j;
+
+    for(i = 0; i <= 7; i++)
+    {
+        // Print leading spaces
+        for(j = 1; j <= 7 - i; j++)
+        {
+            printf("  ");
+        }
+
+        // Left half
+        for(j = 8 - i; j <= 7; j++)
+        {
+            printf("%d ", j);
+        }
+
+        // Middle
+        printf("0 ");
+
+        // Right half
+        for(j = 7; j >= 8 - i; j--)
+        {
+            printf("%d ", j);
+        }
+
+        printf("\n");
+    }
+
+    return 0;
+}
+```
+## OUTPUT
+<img width="412" height="487" alt="image" src="https://github.com/user-attachments/assets/5a465374-c418-4fd6-9900-d9a73b7872e1" />
+
 # Result:
   Thus, the program was implemented and executed successfully, and the required output was obtained.
 
